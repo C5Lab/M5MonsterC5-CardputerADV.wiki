@@ -34,3 +34,36 @@ python flash_board.py
 
 
 ## [Troubleshooting](https://github.com/C5Lab/M5MonsterC5-CardputerADV/wiki/Flashing/Flashing#troubleshooting)
+
+## 🔌 Entering Download Mode
+
+In some cases, the device must be manually forced into **download (bootloader) mode**  
+before flashing.
+
+---
+
+### ESP32-C5 (M5MonsterC5)
+
+To enter download mode:
+
+1. **Press and hold** the `BOOT` button  
+2. **Press `RESET` once**  
+3. **Release the `BOOT` button**
+
+The ESP32-C5 should now be detected by the flasher.
+
+---
+
+### CardputerADV
+
+When connecting CardputerADV to a computer:
+
+1. **Press and hold** the `BtnGo` button  
+2. Connect the USB cable while holding `BtnGo`  
+3. Release the button after connection is established
+
+This ensures the device is detected correctly during flashing or communication.
+
+---
+
+> 💡 If the device is not detected, repeat the procedure and try a different USB cable or port.
