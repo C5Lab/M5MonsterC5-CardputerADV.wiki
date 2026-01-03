@@ -13,7 +13,7 @@
 ## ⚙️ Flashing
 
 - [Web Flasher](Flashing#web-flasher-recommended)
-- [CardputerADV script](ADV)
+- [CardputerADV](Flashing#CardputerADV-python-script)
 - [Troubleshooting](Flashing#troubleshooting)
 
 ---
