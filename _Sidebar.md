@@ -12,9 +12,8 @@
 
 ## ⚙️ Flashing
 
-- [Flashing Overview](Flashing)
 - [Web Flasher](Flashing#web-flasher-recommended)
-- [Manual Flashing](Flashing#manual-flashing-advanced)
+- [CardputerADV script](ADV)
 - [Troubleshooting](Flashing#troubleshooting)
 
 ---
