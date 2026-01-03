@@ -12,3 +12,20 @@ The [WEB FLASHER](https://c5lab.github.io/projectZero/) is the **fastest and saf
 
 > 💡 The Web Flasher can also be used to **update the Flipper Zero companion app**,  
 > if you are using Flipper alongside CardputerADV.
+
+## CardputerADV script
+
+---
+
+### Steps
+
+1. Enter the `binaries-esp32s3` folder in your terminal.
+2. Run the flashing script:
+
+```bash
+python flash_board.py
+```
+3. Watch the below for visual guidance.
+
+![LABC5-flash4](https://github.com/user-attachments/assets/da796122-6d13-4106-85e6-691f6affc0bc)
+
