@@ -32,3 +32,5 @@ python flash_board.py
 
 ![LABC5-flash4](https://github.com/user-attachments/assets/da796122-6d13-4106-85e6-691f6affc0bc)
 
+
+## [Troubleshooting](https://github.com/C5Lab/M5MonsterC5-CardputerADV/wiki/Flashing/Flashing#troubleshooting)
