@@ -1,28 +1,59 @@
-# Welcome to M5MonsterC5-CardputerADV!
+# M5MonsterC5 – CardputerADV Edition
+is an application for Cardputer-ADV. It acts as a wrapper for ESP32C5 with projectZero software.
 
-## What is it?
+> **Hybrid Wi-Fi Offensive & Research Framework**  
+> Evil Twin • WPA3 SAE Overflow • Wardriving • Sniffer • Karma  
+> Powered by **ESP32-C5** | UI via **CardputerADV**
+
+ProjectZero is a modular Wi-Fi offensive and research toolkit originally developed for **Flipper Zero**  
+and now fully adapted for **CardputerADV**.
+
+![IMG_7270](https://github.com/user-attachments/assets/d3bf6e19-58a0-480d-a659-02f1e2a68809)
+
+⚠️ **Core firmware and attack logic remain unchanged.**  
+Only hardware control and UI workflow differ.
+
+---
+
+## 🚀 Features
+
+| Attack | Name | Description |
+|------|------|-------------|
+| ⚡️ | **Deauthentication** | Multi-channel deauth, 5GHz support, ultra-fast |
+| 👾 | **Evil Twin** | Fake AP, captive portal, credential capture, password verify |
+| 👾 | **Phishing Portal** | Portable captive portal with live credential harvesting |
+| 🔥 | **WPA3 SAE Overflow** | Commit frame flood, router DDoS, blocks new connections |
+| 📡 | **Wardriving** | GPS logging, SD storage, WiGLE-compatible format |
+| 🛰️ | **Sniffer** | Passive listener: AP ⇄ STA, probes, connection insight |
+| 🕵️ | **Blackout / SnifferDog** | Persistent chaos mode, probe hunting |
+| ✅ | **Whitelist** | Exclude trusted networks from attacks |
+| 🦾 | **Karma Attack** | Clone probe requests, automated social engineering |
+
+---
+
+## 🧭 Wiki Navigation
+
+- 📘 **[Guide](Guide)** – tutorials, screenshots, workflows
+- ⚙️ **[Flashing](Flashing)** – firmware installation & setup
+- ⚔️ **[Attacks](Attacks)** – detailed attack documentation
+
+---
+
+## 🧪 Needed hardware:
+
+- ✅ M5MonsterC5 board (it’s compatible with M5 stack and available on Tindie soon!)
+- ✅ CardputerADV
+- 💾 SD Card 
+
+---
+
+## 🛡️ Disclaimer
+
+ProjectZero is an **offensive security research tool**.  
+Use it only on networks you own or are authorized to test.
 
 
-M5MonsterC5-CardputerADV is an application for Cardputer-ADV. It acts as a wrapper for ESP32C5 with projectZero software.
 
-
-## What can I do with it?
-
-### Scan and attack networks: Deauthenticate, Evil Twin, WPA3 SAE Overflow, grab Handshakes, Sniff packets, list and kick out particular clients.
-
-### Wide-spread attacks against all networks: Mass deauth (Blackout), mass targeted clients kick out (SnifferDog), ad-hoc captive phishing portal, pwn-style handshaker and wardrive with M5 GPS.
-
-### Sniff WiFi networks, detect probe requests and start Karma attack with captive portal
-
-### Detect deauthentication attack
-
-### Bluetooth devices scanning with name resolution, AirTag detection
-
-
-## What do I need to use it?
-
-
-You need an M5 Monster C5 device. It’s compatible with M5 stack and available on Tindie soon!
 
 
 
