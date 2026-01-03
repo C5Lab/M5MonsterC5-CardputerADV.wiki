@@ -13,6 +13,9 @@ The [WEB FLASHER](https://c5lab.github.io/projectZero/) is the **fastest and saf
 > 💡 The Web Flasher can also be used to **update the Flipper Zero companion app**,  
 > if you are using Flipper alongside CardputerADV.
 
+
+
+
 ## CardputerADV script
 
 ---
