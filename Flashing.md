@@ -1,4 +1,4 @@
-## 🌐 [Web Flasher](https://github.com/C5Lab/M5MonsterC5-CardputerADV/wiki/Flashing/Flashing#Web-Flasher)
+## 🌐 [Web Flasher](https://github.com/C5Lab/M5MonsterC5-CardputerADV/wiki/Flashing/Flashing#web-flasher)
 
 The [WEB FLASHER](https://c5lab.github.io/projectZero/) is the **fastest and safest** way to install ProjectZero.
 
@@ -16,7 +16,7 @@ The [WEB FLASHER](https://c5lab.github.io/projectZero/) is the **fastest and saf
 
 
 
-## [CardputerADV](https://github.com/C5Lab/M5MonsterC5-CardputerADV/wiki/Flashing/Flashing#CardputerADV)
+## [CardputerADV](https://github.com/C5Lab/M5MonsterC5-CardputerADV/wiki/Flashing/Flashing#cardputeradv)
 
 ---
 
