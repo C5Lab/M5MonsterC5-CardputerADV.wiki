@@ -2,6 +2,7 @@
 
 ## What is it?
 
+
 M5MonsterC5-CardputerADV is an application for Cardputer-ADV. It acts as a wrapper for ESP32C5 with projectZero software.
 
 
@@ -17,7 +18,10 @@ M5MonsterC5-CardputerADV is an application for Cardputer-ADV. It acts as a wrapp
 
 ### Bluetooth devices scanning with name resolution, AirTag detection
 
+
 ## What do I need to use it?
+
+
 You need an M5 Monster C5 device. It’s compatible with M5 stack and available on Tindie soon!
 
 
