@@ -7,7 +7,7 @@ You can use our predefined .html [Portal Collection](https://github.com/D3h420/E
 ---
 
 **Quick start:**
-<img width="1817" height="1082" alt="ADV_Portal" src="https://github.com/user-attachments/assets/40dd0402-76f0-4aa8-9199-6d7539fa430d" />
+<img alt="ADV_Portal" src="https://github.com/user-attachments/assets/40dd0402-76f0-4aa8-9199-6d7539fa430d" />
 
 ---
 
