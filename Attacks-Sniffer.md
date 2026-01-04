@@ -2,7 +2,7 @@
 
 ---
 
-## Functionality
+**Functionality**
 
 - Silent listening to packets between AP and clients.
 - Reports which access points have active clients & their MAC addresses.
@@ -16,7 +16,7 @@
 
 ---
 
-## 🟧 Usage Steps
+**CLI workflow:**
 
 0. You can start by scanning networks yourself:
 ```bash
