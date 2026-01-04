@@ -81,6 +81,3 @@ start_deauth
 
 ---
 
-> Get your data and vanish before being seen.
-
----
