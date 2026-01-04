@@ -11,7 +11,7 @@ Extra feature: If the owner reboots the router frustrated by the deauth attacks,
 ---
 
 **Quick start:**
-<img width="1817" height="1082" alt="ADV_Evil_Twin" src="https://github.com/user-attachments/assets/ea8917bb-1570-4f4f-af23-4531b8dca61d" />
+<img alt="ADV_Evil_Twin" src="https://github.com/user-attachments/assets/ea8917bb-1570-4f4f-af23-4531b8dca61d" />
 
 ---
 
