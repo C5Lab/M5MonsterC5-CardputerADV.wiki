@@ -1,6 +1,6 @@
 # 🟧 **Portal** 🟧
 
-This feature allows you to quickly set up a new Wifi network by entering its name, for example 'Free Airline Wifi'. When user connects, phishing portal is presented from HTML file asking to log in using for example FB credentials. These are logged into PORTAL.TXT file on sd card and presented on flipper screen.
+This feature allows you to quickly set up a new Wifi network by entering its name, for example 'Free Airline Wifi'. When user connects, phishing portal is presented from HTML file asking to log in using for example FB credentials. These are logged into PORTAL.TXT file on sd card and presented on CardputerADV screen.
 
 ---
 
