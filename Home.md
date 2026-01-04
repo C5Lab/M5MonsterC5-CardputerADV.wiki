@@ -5,8 +5,7 @@ is an application for Cardputer-ADV. It acts as a wrapper for ESP32C5 with proje
 > Evil Twin • WPA3 SAE Overflow • Wardriving • Sniffer • Karma  
 > Powered by **ESP32-C5** | UI via **CardputerADV**
 
-ProjectZero is a modular Wi-Fi offensive and research toolkit originally developed for **Flipper Zero**  
-and now fully adapted for **CardputerADV**.
+ProjectZero is a modular Wi-Fi offensive and research toolkit for **CardputerADV**.
 
 ![IMG_7270](https://github.com/user-attachments/assets/d3bf6e19-58a0-480d-a659-02f1e2a68809)
 
