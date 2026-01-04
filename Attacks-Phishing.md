@@ -2,6 +2,8 @@
 
 This feature allows you to quickly set up a new Wifi network by entering its name, for example 'Free Airline Wifi'. When user connects, phishing portal is presented from HTML file asking to log in using for example FB credentials. These are logged into PORTAL.TXT file on sd card and presented on CardputerADV screen.
 
+You can use our predefined [Portal Collection](https://github.com/D3h420/Evil-Portals-Collection)
+
 ---
 
 **Quick start:**
