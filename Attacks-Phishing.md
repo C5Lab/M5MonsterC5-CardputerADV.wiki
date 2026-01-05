@@ -13,7 +13,7 @@ You can use our predefined .html [Portal Collection](https://github.com/D3h420/E
 
 **How it works:**
 
-Operator enters SSID name and selects HTML file. When victim connects, operator will see entered credentials on the flipper screen and these will be logged on SD card as well.
+Operator enters SSID name and selects HTML file. When victim connects, operator will see entered credentials on the Cardputer screen and these will be logged on SD card as well.
 
 ---
 
