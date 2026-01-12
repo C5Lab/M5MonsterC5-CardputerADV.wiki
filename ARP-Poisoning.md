@@ -1,6 +1,8 @@
 # 🦠 **ARP Poisoning** 🧪
 
+
 ARP Poisoning is a Man-in-the-Middle attack in which an attacker sends forged ARP replies, associating their MAC address with the IP address of another host (e.g. the gateway). This allows interception, modification, or disruption of network traffic within a local network without the victims’ awareness. The attack exploits the lack of authentication in the ARP protocol.
+
 ---
 
 
