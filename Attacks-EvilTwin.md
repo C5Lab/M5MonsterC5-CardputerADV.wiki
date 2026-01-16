@@ -6,7 +6,7 @@ Some good long passwords are really hard to crack by just a brute force. It’s 
 
 This attack will attack original network and create a new network with the same name as attacked one. When owner connects, will be prompted to enter a password to upgrade router.
 
-Extra feature: If the owner reboots the router frustrated by the deauth attacks, it may start on different channel. Therefore networks are scanned every few minutes to detect if channel has been changed.  
+You can use our predefined .html [Portal Collection](https://github.com/D3h420/Evil-Portals-Collection)
 
 ---
 
