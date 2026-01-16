@@ -27,7 +27,8 @@
 - [ARP Poisoning](ARP-Poisoning)
 - [Wardriving](Attacks-Wardriving)
 - [Sniffer](Attacks-Sniffer)
-- [Blackout / SnifferDog](Attacks-Blackout)
+- [SnifferDog](Attacks-SnifferDog)
+- [Blackout](Attacks-Blackout)
 - [Karma Attack](Attacks-Karma)
 
 
