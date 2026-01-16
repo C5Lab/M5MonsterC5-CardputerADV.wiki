@@ -6,7 +6,7 @@ Blackout is designed for maximum disruption. It continuously deauthenticates **a
 ---
 
 **Quick start:**
-<img width="1821" height="456" alt="ADV_Blackout" src="https://github.com/user-attachments/assets/9609b4ca-dac1-418e-85b2-2d161826f656" />
+<img alt="ADV_Blackout" src="https://github.com/user-attachments/assets/9609b4ca-dac1-418e-85b2-2d161826f656" />
 
 ---
 
