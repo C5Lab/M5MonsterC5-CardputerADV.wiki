@@ -32,9 +32,9 @@ Only hardware control and UI workflow differ.
 
 ## 🧭 Wiki Navigation
 
-- 📘 **[Guide](Guide)** – tutorials, screenshots, workflows
 - ⚙️ **[Flashing](Flashing)** – firmware installation & setup
 - ⚔️ **[Attacks](Attacks)** – detailed attack documentation
+- 📘 **[WPA-SEC](WPA-SEC)** – uploading loots
 
 ---
 
