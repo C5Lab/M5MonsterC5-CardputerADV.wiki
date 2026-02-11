@@ -4,12 +4,6 @@
 
 ---
 
-## 📘 Guide
-
-- [Getting Started](Guide)
-
----
-
 ## ⚙️ Flashing
 
 - [Web Flasher](Flashing#web-flasher-recommended)
